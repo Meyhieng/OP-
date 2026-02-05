@@ -1,0 +1,15 @@
+  190  git remote add origin https://github.com/Meyhieng/OP-.git
+  191  git push origin activity1
+  192  git push
+  193  git push -u origin activity1
+  194  mkdir ~/class_activity2
+  195  rm -r class_activity2
+  196  cd ..
+  197  mkdir ~/class_activity2
+  198  ls
+  199  cd class_activity2
+  200  nano forkchild.c
+  201  gcc -o forkchild forkchild.c
+  202  ./forkchild > result_forkchild.txt
+  203  cat result_forkchild.txt
+  204  history | tail -n 15 > command_used_forkchild.txt
