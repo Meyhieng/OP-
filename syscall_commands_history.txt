@@ -1,0 +1,50 @@
+  134  ./system
+  135  nano fork.c
+  136  gcc fork.c -o fork
+  137  ./fork
+  138  nano parent-child.c
+  139  gcc parent-child.c -o parent-child
+  140  ./parent-child
+  141  nano parent-child.c
+  142  gcc parent-child.c -o parent-child
+  143  ./parent-child
+  144  cat TEST
+  145  nano fork-exec.c
+  146  gcc fork-exec.c -o fork-exec
+  147  ./fork-exec
+  148  nano clock.c
+  149  gcc clock.c -o clock
+  150  ./clock
+  151  nano old-signal.c
+  152  gcc old-signal.c -o old-signal
+  153  ./old-signal
+  154  cd tp7_DS
+  155  nano new-signal.c
+  156  gcc new-signal.c -o new-signal
+  157  ./new-signal
+  158  cd tp7_DS
+  159  nano print-pid.c
+  160  nano system.c
+  161  nano fork.c
+  162  nano parent-child.c
+  163  nano fork-exec.c
+  164  nano clock.c
+  165  nano old-signal.c
+  166  gcc old-signal.c -o old-signal
+  167  ./old-signal
+  168  ssh gic-san-meyhieng@192.168.0.50
+  169  ls
+  170  mkdir ~/class_activity1
+  171  cd ~/class_activity1
+  172  nano syscall_linux.c
+  173  gcc syscall_linux.c -o syscall_linux
+  174  ./syscall_linux
+  175  tree
+  176  result.txt → copyresult.txt
+  177  nano result.txt
+  178  nano copyfilesyscall.c
+  179  gcc copyfilesyscall.c -o copyfilesyscall
+  180  ./copyfilesyscall
+  181  cat copyresult.txt
+  182  tree
+  183  history | tail -n 50 > /home/meyhieng/class_activity1/syscall_commands_history.txt
